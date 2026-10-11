@@ -1,7 +1,5 @@
-# Professional DevOps Stack
-### Complete Infrastructure Automation Platform
+# modern-ci-stack
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Ansible](https://img.shields.io/badge/ansible-2.9+-red.svg)
 ![Docker](https://img.shields.io/badge/docker-20.10+-blue.svg)
 ![Security](https://img.shields.io/badge/security-hardened-green.svg)
@@ -10,13 +8,12 @@
 
 ## 🌟 Overview
 
-The **Professional DevOps Stack** is a complete, production-ready infrastructure automation platform that deploys a modern DevOps environment with enterprise-grade security. Built with **Infrastructure as Code** principles, it provides everything needed for software development teams to collaborate, build, and deploy applications securely.
+Ansible roles that provision one server with Traefik and automatic Let's Encrypt certificates, Jenkins, Mattermost on PostgreSQL, and UFW and Fail2ban hardening, with secrets kept in Ansible Vault. Personal project, published in 2025.
 
 ### What This Project Does
 
 - **🚀 One-Command Deployment** - Deploy entire DevOps infrastructure with a single command
-- **🔒 Security-First Design** - Enterprise security with encrypted secrets, firewall, and intrusion prevention
-- **⚡ Production Ready** - Optimized for performance with resource limits and monitoring
+- **🔒 Hardening** - Secrets encrypted with Ansible Vault, UFW firewall and Fail2ban intrusion prevention
 - **🌐 Domain Management** - Automatic SSL certificates and subdomain routing
 - **📊 Complete Observability** - Logging, monitoring, and service health checks
 - **🔧 Developer Friendly** - Easy configuration, clear documentation, and extensible design
@@ -609,12 +606,6 @@ We welcome contributions! Please follow these guidelines:
 - Comment complex configurations
 - Follow Ansible best practices
 - Include error handling
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
